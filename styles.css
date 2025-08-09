@@ -1,0 +1,53 @@
+body {
+	font-family: "Noto Sans Thai", sans-serif;
+}
+
+html {
+	font-size: 62.5%;
+	box-sizing: border-box;
+	margin: 0;
+}
+
+#loading {
+	display: none;
+}
+
+.card-img-top {
+	height: 48rem;
+	object-fit: cover;
+}
+
+#results {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 1.5rem;
+}
+
+.app-logo {
+	display: flex;
+	flex-direction: row;
+	align-items: flex-end;
+	justify-content: flex-start;
+	gap: 1.2rem;
+	margin-bottom: 1.8rem;
+}
+
+.card-body {
+	display: flex;
+	flex-direction: column;
+	padding: 1rem;
+}
+
+.card-container {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	border: 1px solid #ddd;
+	border-radius: 0.25rem;
+	overflow: hidden;
+	padding: 1rem;
+}
+
+.card-text.flex-grow-1 {
+	flex-grow: 1;
+}
